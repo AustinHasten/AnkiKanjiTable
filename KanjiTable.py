@@ -195,7 +195,7 @@ class KanjiTable(QTableWidget):
 
         image.save(fileName, b"PNG")
 
-        self.cleanup(oldSize)
+        self.cleanupAfterScreenshot(oldSize)
 
     def hideScrollBars(self) -> None:
         self.setVerticalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
